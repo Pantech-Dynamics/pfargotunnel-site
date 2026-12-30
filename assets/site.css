@@ -1,0 +1,111 @@
+/* pfargotunnel.com — Pantech Dynamics brand tokens (from pantechdynamics.com). */
+:root {
+  --ink: #0a0c10;
+  --black: #000000;
+  --graphite: #1b1e24;
+  --steel: #6e7681;
+  --ash: #cdcdc9;
+  --paper: #ffffff;
+  --orbit: #1e56ff;
+  --orbit-light: #5b86ff;
+  --live: #2ecc8f;
+  --hairline: rgb(205 205 201 / 0.16);
+  --radius: 16px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--paper);
+  font-family: "Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--orbit-light); text-underline-offset: 3px; }
+a:hover { color: var(--paper); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--orbit-light); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { width: min(1080px, 100% - 48px); margin-inline: auto; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--hairline); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--paper); text-decoration: none; font-weight: 600; letter-spacing: -0.01em; }
+.brand svg { color: var(--paper); flex: none; }
+.brand small { color: var(--ash); font-weight: 500; }
+.nav { display: flex; gap: 22px; font-size: 15px; }
+.nav a { color: var(--ash); text-decoration: none; }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--paper); }
+
+/* Hero */
+.hero { padding: 88px 0 56px; border-bottom: 1px solid var(--hairline); }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orbit-light); background: rgb(91 134 255 / 0.12); padding: 6px 12px; border-radius: 999px; }
+.eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--live); }
+h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.04; letter-spacing: -0.035em; margin: 22px 0 18px; font-weight: 600; }
+h1 span { color: var(--orbit-light); }
+.lede { font-size: clamp(18px, 2.2vw, 21px); color: var(--ash); max-width: 720px; margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; }
+.btn-primary { background: var(--orbit); color: var(--paper); }
+.btn-primary:hover { background: var(--orbit-light); color: var(--paper); }
+.btn-ghost { border: 1px solid var(--hairline); color: var(--paper); }
+.btn-ghost:hover { border-color: var(--ash); color: var(--paper); }
+
+/* Sections */
+section { padding: 56px 0; border-bottom: 1px solid var(--hairline); }
+h2 { font-size: clamp(24px, 3vw, 32px); letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 14px; font-weight: 600; }
+h3 { font-size: 18px; margin: 0 0 8px; letter-spacing: -0.01em; font-weight: 600; }
+p { margin: 0 0 14px; }
+.muted { color: var(--ash); }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 28px; }
+.card { background: var(--graphite); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 24px; }
+.card p { color: var(--ash); margin: 0; font-size: 16px; }
+.card .num { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: rgb(91 134 255 / 0.14); color: var(--orbit-light); font-weight: 600; font-size: 14px; margin-bottom: 14px; }
+
+.notice { background: var(--graphite); border: 1px solid var(--hairline); border-left: 3px solid var(--orbit); border-radius: 12px; padding: 18px 20px; color: var(--ash); }
+.notice strong { color: var(--paper); }
+
+.contact { display: grid; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
+.contact li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; background: var(--graphite); border: 1px solid var(--hairline); border-radius: 12px; padding: 16px 18px; }
+.contact span { color: var(--ash); }
+code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+code { background: rgb(205 205 201 / 0.08); padding: 2px 6px; border-radius: 6px; }
+ol.steps { padding-left: 20px; color: var(--ash); }
+ol.steps li { margin-bottom: 8px; }
+ol.steps strong { color: var(--paper); }
+
+/* Footer */
+.site-footer { padding: 36px 0 48px; color: var(--steel); font-size: 14px; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+.site-footer a { color: var(--ash); text-decoration: none; }
+.site-footer a:hover { color: var(--paper); }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
+
+@media (max-width: 640px) {
+  .nav { gap: 14px; font-size: 14px; }
+  .brand small { display: none; }
+  .hero { padding: 56px 0 40px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn { transition: background-color 0.15s ease, border-color 0.15s ease; }
+}
+
+.mt { margin-top: 28px; }
+section[data-last] { border-bottom: 0; }
+
+/* Small screens: wrap long addresses and keep the header within the viewport. */
+code, .contact span, .lede, p { overflow-wrap: anywhere; }
+.site-header .wrap > * { min-width: 0; }
+@media (max-width: 640px) {
+  .site-header .wrap { height: auto; padding: 14px 0; flex-wrap: wrap; row-gap: 8px; }
+  .nav a[href^="https://pantechdynamics.com"] { display: none; }
+  .contact li { flex-direction: column; }
+}

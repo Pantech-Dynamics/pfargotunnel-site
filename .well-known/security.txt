@@ -1,0 +1,7 @@
+Contact: mailto:security@pfargotunnel.com
+Contact: mailto:abuse@pfargotunnel.com
+Contact: https://pfargotunnel.com/abuse/
+Expires: 2027-12-29T00:00:00Z
+Policy: https://pantechdynamics.com/legal/acceptable-use
+Preferred-Languages: en
+Canonical: https://pfargotunnel.com/.well-known/security.txt
